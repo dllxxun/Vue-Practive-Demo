@@ -13,11 +13,14 @@ import E06ParentComponent from "@/components/example4/ParentComponent.vue";
 import E07OptionsApi from "@/components/example5/E-07-Options-API.vue";
 import ChildComponent1 from "@/components/example4/ChildComponent1.vue";
 import ChildComponent2 from "@/components/example4/ChildComponent2.vue";
-import ParentComponent from "@/components/example4/ParentComponent.vue";
+
 import E08CompositionApi from "@/components/example5/E-08-composition-api.vue";
 import E10Ref from "@/components/example6/E-10-ref.vue";
 import E11Reactive from "@/components/example6/E-11-reactive.vue";
 import E12RefComponent from "@/components/example6/E-12-ref-component.vue";
+import ParentComponent from "@/components/example4/ParentComponent.vue";
+import E07OptionsAPI from "@/components/example5/E-07-Options-API.vue";
+import E09CompositionAPI2 from "@/components/example5/E-09-composition-API2.vue";
 
 export default defineComponent({
   name: 'App',
