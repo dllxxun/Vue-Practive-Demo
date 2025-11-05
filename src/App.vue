@@ -1,5 +1,5 @@
 <template>
-  <E04Directives></E04Directives>
+  <E12RefComponent></E12RefComponent>
 </template>
 
 <script lang="ts">
@@ -11,11 +11,18 @@ import E04Directives from "@/components/example2/E-04-directives.vue";
 import E05ParentComponent from "@/components/example3/ParentComponent.vue";
 import E06ParentComponent from "@/components/example4/ParentComponent.vue";
 import E07OptionsApi from "@/components/example5/E-07-Options-API.vue";
+import ChildComponent1 from "@/components/example4/ChildComponent1.vue";
+import ChildComponent2 from "@/components/example4/ChildComponent2.vue";
+import ParentComponent from "@/components/example4/ParentComponent.vue";
+import E08CompositionApi from "@/components/example5/E-08-composition-api.vue";
+import E10Ref from "@/components/example6/E-10-ref.vue";
+import E11Reactive from "@/components/example6/E-11-reactive.vue";
+import E12RefComponent from "@/components/example6/E-12-ref-component.vue";
 
 export default defineComponent({
   name: 'App',
   components: {
-    E04Directives
+    E12RefComponent
   }
 });
 </script>

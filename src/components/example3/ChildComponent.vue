@@ -1,39 +1,24 @@
 <template>
   <div>
     <p>{{ message }}</p>
-    <p>{{ id }}</p>
-    <p>{{ password }}</p>
-    <button @click="sendEvent">Send Event</button>
+    <button @click="emit('custom-event', 'Hello from child')">Send Event</button>
   </div>
 </template>
 
 <script setup>
-/*
-  defineProps : 부모로부터 데이터(props)를 받을 때 사용
-  defineEmits : 자식에서 부모로 이벤트를 보낼 때 사용
-*/
+import { defineProps, defineEmits } from 'vue'
 
+// 부모에서 전달받은 props 정의
 const props = defineProps({
-  message: String,
-  id: String,
-  password: String
-});
+  message: String
+})
 
-const emit = defineEmits(['custom-event']);
-
-const sendEvent = () => {
-  emit('custom-event', 'Hello from child');
-};
+// 부모에게 전달할 이벤트 정의
+const emit = defineEmits(['custom-event'])
 </script>
 
 <style scoped>
-div {
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-}
-button {
-  margin-top: 10px;
-  cursor: pointer;
+p {
+  font-size: 1.2rem;
 }
 </style>

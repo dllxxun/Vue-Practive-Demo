@@ -1,14 +1,7 @@
-<script>
-export default {
-  name: 'E09CompositionApi'
-}
-</script>
-
-
 <script setup>
-import { ref, computed, watch, onBeforeMount, onMounted, onBeforeUpdate, onUpdated, onBeforeUnmount, onUnmounted, defineProps } from 'vue';
+import { ref, computed, watch, onBeforeMount, onMounted, onBeforeUpdate, onUpdated, onBeforeUnmount, onUnmounted } from 'vue';
 
-// props 정의
+// props 정의 (defineProps는 import ❌)
 const props = defineProps({
   title: {
     type: String,
@@ -35,7 +28,7 @@ const resetGreetCount = () => {
   greetCount.value = 0;
 };
 
-// 감시자(watch) 설정
+// 감시자 설정
 watch(greetCount, (newValue, oldValue) => {
   console.log(`Greet count changed from ${oldValue} to ${newValue}`);
   if (newValue >= 3) {
@@ -43,7 +36,7 @@ watch(greetCount, (newValue, oldValue) => {
   }
 });
 
-// 라이프사이클 훅 정의
+// 라이프사이클 훅
 onBeforeMount(() => console.log('beforeMount hook'));
 onMounted(() => console.log('mounted hook'));
 onBeforeUpdate(() => console.log('beforeUpdate hook'));
